@@ -581,6 +581,11 @@ export default function ClosReserveDashboard() {
             }}>Mars 2026</div>
           </div>
           <HairlineDivider vertical />
+          <Link href="/marges" className="px-5 py-2.5 transition-colors inline-block" style={{
+            background: 'transparent', border: `1px solid ${C.border}`, color: C.creamDim,
+            fontFamily: FONTS.body, fontSize: 11, letterSpacing: '0.14em',
+            textTransform: 'uppercase', fontWeight: 500,
+          }}>Analyser les marges</Link>
           <Link href="/drm" className="px-5 py-2.5 transition-colors inline-block" style={{
             background: 'transparent', border: `1px solid ${C.gold}`, color: C.gold,
             fontFamily: FONTS.body, fontSize: 11, letterSpacing: '0.14em',
